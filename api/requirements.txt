@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy>=2
+python-dotenv
+pandas
+openpyxl
+psycopg2-binary        # ← driver de Postgres
